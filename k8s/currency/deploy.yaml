@@ -22,7 +22,7 @@ spec:
   template:
     metadata:
       labels:
-        
+       # 
         opentelemetry.io/name: opentelemetry-demo-currencyservice
         app.kubernetes.io/instance: opentelemetry-demo
         app.kubernetes.io/component: currencyservice
